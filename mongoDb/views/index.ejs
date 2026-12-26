@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter</title>
+</head>
+
+<body>
+    <h1>Twitter</h1>
+    <p>hello this app is clone of twitter</p>
+    <br>
+    <br>
+    <br>
+    <hr>
+    <%for (user of data){%>
+        <div>
+
+            <h2>
+                <%= user.fullName %>
+            </h2>
+
+            <label> Username:<span>&nbsp@<%= user.username %></span></label>
+            <br>
+
+            <label>Bio:<span>&nbsp<%= user.bio %></span>
+            </label>
+
+            <hr>
+
+
+            <%}%>
+</body>
+
+</html>
