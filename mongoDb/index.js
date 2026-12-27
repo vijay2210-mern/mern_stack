@@ -23,6 +23,27 @@ app.get("/", async (req,res)=>{
     res.render("index.ejs" ,{data});
 });
 
+app.get("/post",(req,res)=>{
+    res.render("new.ejs");
+});
+
+app.post("/post",(req,res)=>{
+    let {username,fullName, email,password, bio,profileimage} = req.body;
+    console.log(req.body);
+    user.insertOne({
+        username:username,
+        fullName:fullName,
+        email:email,
+        password:password,
+        bio:bio,
+        profileimage:profileimage
+
+    })
+    res.redirect("/");
+
+});
+
+
 
 
 app.listen(port, ()=>{

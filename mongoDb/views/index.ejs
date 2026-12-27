@@ -11,6 +11,7 @@
     <h1>Twitter</h1>
     <p>hello this app is clone of twitter</p>
     <br>
+    <a href="http://localhost:8080/post"><button>Create new post</button></a>
     <br>
     <br>
     <hr>
@@ -18,15 +19,14 @@
         <div>
 
             <h2>
-                <%= user.fullName %>
+                <a><%= user.fullName %></a>
+                <span><button>Follow</button></span>
             </h2>
+          
 
             <label> Username:<span>&nbsp@<%= user.username %></span></label>
             <br>
-
-            <label>Bio:<span>&nbsp<%= user.bio %></span>
-            </label>
-
+            <a href="/">See in detail</a>
             <hr>
 
 
