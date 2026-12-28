@@ -16,12 +16,12 @@ app.use(express.urlencoded({extended:true}));
 mongoose.connect('mongodb://127.0.0.1:27017/twitter')
   .then(() => console.log('Connected!'));
 
-user.insertMany(users);
-app.get("/", async (req,res)=>{
-    const userss =  await user.find();
-    let data =  userss;
-    res.render("index.ejs" ,{data});
-});
+// user.insertMany(users);
+// app.get("/", async (req,res)=>{
+//     const userss =  await user.find();
+//     let data =  userss;
+//     res.render("index.ejs" ,{data});
+// });
 
 app.get("/post",(req,res)=>{
     res.render("new.ejs");
@@ -43,7 +43,12 @@ app.post("/post",(req,res)=>{
 
 });
 
+app.get("/post/:id",async(req,res)=>{
+    let {id}=  req.params;
+    let post = await user.findById(id);
+    res.render("show.ejs",{post});
 
+})
 
 
 app.listen(port, ()=>{
