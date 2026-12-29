@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a Post</title>
+</head>
+<body>
+    <h1>Create Your Post</h1>
+    <form method="post" action="/post/<%=user%>/new">
+ <label> content
+    </label>
+    <br>
+    <textarea name="content" col="10", row="20" placeholder="Enter your Content"></textarea>
+    <br>
+    <br>
+    <input type="url" placeholder="Enter image url" name="image">
+    <button>Submit</button>
+    </form>
+   
+</body>
+</html>

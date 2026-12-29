@@ -32,7 +32,13 @@ const userSchema  = new mongoose.Schema({
     following: [{
         type: mongoose.Schema.Types.ObjectId,
         ref: "User"
-    }]
+    }],
+    post: [
+    {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "post"
+    }
+]
 
 
 });

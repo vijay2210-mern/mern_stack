@@ -11,7 +11,7 @@
     <h1>Twitter</h1>
     <p>hello this app is clone of twitter</p>
     <br>
-    <a href="http://localhost:8080/post"><button>Create new post</button></a>
+    <a href="http://localhost:8080/post"><button>Create new User</button></a>
     <br>
     <br>
     <hr>
@@ -27,10 +27,24 @@
             <label> Username:<span>&nbsp@<%= user.username %></span></label>
             <br>
             <a href="http://localhost:8080/post/<%=user._id%>">See in detail</a>
-            <hr>
+            <br>
+            <br>
+            
+          
+
+            <% user.post.forEach((p) => { %>
+                  <h1>posts</h1>
+
+        <h3><%= p.content %></h3>
+
+        <img src="<%= p.image %>" width="200">
+
+    <% }) %>
+    <hr>
 
 
             <%}%>
+
 </body>
 
 </html>
